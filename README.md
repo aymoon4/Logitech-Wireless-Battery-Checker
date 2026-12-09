@@ -230,6 +230,7 @@ Only run the executable if you trust its source and have verified its SHA-256 ha
 BatteryCheck/
 │
 ├── BatteryCheck.cs       # Main application source code
+├── BatteryCheck.exe      # Windows executable
 ├── BatteryCheck.ico      # Application icon
 ├── BuildExe.bat          # Build script
 ├── LICENSE               # MIT License
