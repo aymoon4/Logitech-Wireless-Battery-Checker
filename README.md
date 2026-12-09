@@ -265,4 +265,4 @@ See the [LICENSE](LICENSE) file for more information.
 
 **Logitech BatteryCheck** – Simple battery monitoring for your Logitech wireless mouse.
 
-[View Releases](https://github.com/aymoon4/BatteryCheck/releases) · [Report an Issue](https://github.com/aymoon4/BatteryCheck/issues)
+[View Releases](https://github.com/aymoon4/Logitech-Wireless-Battery-Checker/releases) · [Report an Issue](https://github.com/aymoon4/Logitech-Wireless-Battery-Checker/issues)
