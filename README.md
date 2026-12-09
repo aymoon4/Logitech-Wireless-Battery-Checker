@@ -57,7 +57,7 @@ The easiest way to get started is to download the precompiled application.
 
 ### 1. Download
 
-Go to the [Releases](https://github.com/aymoon4/BatteryCheck/releases) page and download:
+Go to the [Releases](https://github.com/aymoon4/Logitech-Wireless-Battery-Checker/releases) page and download:
 
 `BatteryCheck.exe`
 
