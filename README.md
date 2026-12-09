@@ -4,7 +4,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-Windows-blue?logo=windows)](https://www.microsoft.com/windows)
 [![Language](https://img.shields.io/badge/language-C%23-68217A?logo=csharp)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/aymoon4/BatteryCheck/releases)
 
 ---
