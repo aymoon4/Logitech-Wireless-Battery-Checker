@@ -232,10 +232,9 @@ BatteryCheck/
 ├── BatteryCheck.cs       # Main application source code
 ├── BatteryCheck.ico      # Application icon
 ├── BuildExe.bat          # Build script
-│
-├── README.md             # Project documentation
-├── RELEASE_NOTES.md      # Release information
 ├── LICENSE               # MIT License
+├── README.md             # Project documentation
+
 
 ```
 
